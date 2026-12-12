@@ -2,8 +2,6 @@ name: Cross-Schedule Bot
 
 on:
   # Check for due posts every 15 minutes
-  schedule:
-    - cron: "*/15 * * * *"
 
   # Allow manual trigger from GitHub UI
   workflow_dispatch:
